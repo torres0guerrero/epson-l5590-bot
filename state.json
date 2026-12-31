@@ -1,12 +1,13 @@
 {
-  "last_notified_price": 6174.1,
+  "last_notified_price": 6175.0,
   "in_stock": true,
   "last_product_title": "Multifuncional Epson EcoTank L5590",
   "last_store": "Amazon MX",
-  "last_check_utc": "2026-12-31T13:07:24.490283+00:00",
-  "last_notification_utc": "2026-12-31T13:07:24.490283+00:00",
+  "last_check_utc": "2026-12-31T21:52:51.918089+00:00",
+  "last_notification_utc": "2026-12-31T21:52:51.918089+00:00",
   "last_day_culiacan": "2026-12-31",
   "seen_today": [
-    "6174.10|amazon mx|multifuncional epson ecotank l5590"
+    "6174.10|amazon mx|multifuncional epson ecotank l5590",
+    "6175.00|amazon mx|multifuncional epson ecotank l5590"
   ]
 }
